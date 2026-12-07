@@ -95,6 +95,9 @@ not_show_date: true
 20260529：新增Houdini flocking
 
 20260601：更新digital earth cloud
+
+20261206：新增barista和flower紀錄
+
 <br>
 
 ## Lessons learned

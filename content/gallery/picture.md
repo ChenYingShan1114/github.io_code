@@ -1,5 +1,5 @@
 ---
-title: "My Travel Log"
+title: "My Travel Path"
 date: 2024-06-30
 draft: false
 description: "The world in my eye"
